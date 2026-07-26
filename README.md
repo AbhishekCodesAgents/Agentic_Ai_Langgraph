@@ -17,3 +17,6 @@ uv add langgraph langchain langchain-openai python-dotenv
 Test-Path pyproject.toml
 
 uv add langchain-anthropic
+
+# 3. Run the python file
+uv run main.py
