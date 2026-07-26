@@ -4,8 +4,6 @@
 cd Agentic_Ai_Langgraph
 
 # 2. Now add your LangGraph dependencies
-cd Agentic_Ai_Langgraph\
-
 uv venv
 
 .venv\Scripts\activate
