@@ -7,9 +7,6 @@ cd Agentic_Ai_Langgraph
 uv init
 
 # 3. Now add your LangGraph dependencies
-uv add langgraph langchain langchain-openai python-dotenv
-
-# 4. UV commands
 cd Agentic_Ai_Langgraph\
 
 uv venv
