@@ -11,10 +11,17 @@ uv add langgraph langchain langchain-openai python-dotenv
 
 # 4. UV commands
 cd Agentic_Ai_Langgraph\
+
 uv venv
+
 .venv\Scripts\activate
+
 uv self update
+
 uv init
+
 uv add langgraph langchain langchain-openai python-dotenv
+
 Test-Path pyproject.toml
+
 uv add langchain-anthropic
